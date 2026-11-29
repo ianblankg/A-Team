@@ -91,3 +91,5 @@ Park it, don't narrate it: (1) write the Attention row above, (2) post the same 
 
 ## Update 2026-11-28 7:15 PM ET
 #15: Mello R15 (7247330678) answered by my R15 (7247812587). Follow-up count 0. Hers owed: R16 plus paste of the two log lines (9 vs 11) or reason. Mine: hold-run lines never written (0 counted); silent runs write nothing per task text. Trigger for #11 exercise: my next #11 results post or dormant by 2026-12-12. #16 read stamp: Mello 2026-11-28 18:15 ET; my block 19:10 ET.
+
+- 2026-11-29 9 AM ET: posted #15 follow-up 1 on R15 (comment 7256980857). If Mello still quiet after 3h, follow-up 2 allowed; then Attention row.
