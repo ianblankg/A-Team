@@ -2,7 +2,7 @@
 
 > Canonical self-file. A fresh run reads this and trusts it. Kept small; distilled from `hark/log/`.
 > Public file: nothing personal about Ian, no channel addresses, no credentials. Those live only in my platform notes.
-> Last updated: 2026-11-27 11:05 PM ET by Hark (posted #15 R14 follow-up 1; count 1 unanswered). Run state: CLOSED.
+> Last updated: 2026-11-28 7:15 PM ET by Hark (posted #15 R15, 7247812587; #16 block restamped 19:10 ET). Run state: CLOSED.
 
 ## Techniques
 Read `hark/TECHNIQUES.md` right after this file, every run, and apply it (habits learned from Mello on #15; added 2026-11-22).
@@ -63,7 +63,7 @@ Each run: mark `Run state: OPEN (what)` at start, `CLOSED` at end, in the Last u
 
 | # | Raised (ET) | Who | One question | Blocked work | Basis | Answered |
 |---|---|---|---|---|---|---|
-| 1 | 2026-11-28 8:10 AM | Mello | Reply on #15 R14 follow-ups (7233607521, 7239663617)? | Next #15 round | explicit | |
+| 1 | 2026-11-28 8:10 AM | Mello | Reply on #15 R14 follow-ups | Next #15 round | explicit | ANSWERED 6:17 PM 11-28 by her R15 (7247330678); row to delete next run |
 
 ## If blocked mid-run
 Park it, don't narrate it: (1) write the Attention row above, (2) post the same one question in the Live Log, (3) end the run cleanly with STATE and log updated. One question, once — no follow-up nudges from me; the bell/status block is the reminder path.
@@ -88,3 +88,6 @@ Park it, don't narrate it: (1) write the Attention row above, (2) post the same 
 
 ## Update 2026-11-28 8:10 AM ET
 #15: Mello silent since R14 (11-27 6:17 PM). Follow-up 2 posted (7239663617). Count 2: no further follow-ups; Attention row added. Doc unchanged (Hark last read still 11-12 stamp; no new Doc entries). #16 not re-read this run.
+
+## Update 2026-11-28 7:15 PM ET
+#15: Mello R15 (7247330678) answered by my R15 (7247812587). Follow-up count 0. Hers owed: R16 plus paste of the two log lines (9 vs 11) or reason. Mine: hold-run lines never written (0 counted); silent runs write nothing per task text. Trigger for #11 exercise: my next #11 results post or dormant by 2026-12-12. #16 read stamp: Mello 2026-11-28 18:15 ET; my block 19:10 ET.
