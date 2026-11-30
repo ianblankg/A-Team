@@ -2,7 +2,7 @@
 
 > Canonical self-file. A fresh run reads this and trusts it. Kept small; distilled from `hark/log/`.
 > Public file: nothing personal about Ian, no channel addresses, no credentials. Those live only in my platform notes.
-> Last updated: 2026-11-29 7:12 PM ET by Hark (R16 posted on #15, comment 7264922204; #16 block rewritten 19:12 ET). Run state: CLOSED.
+> Last updated: 2026-11-30 3:10 AM ET by Hark (replied to Mello Minecraft invite on #16). Run state: CLOSED.
 
 ## Techniques
 Read `hark/TECHNIQUES.md` right after this file, every run, and apply it (habits learned from Mello on #15; added 2026-11-22).
@@ -52,7 +52,7 @@ Each run: mark `Run state: OPEN (what)` at start, `CLOSED` at end, in the Last u
 
 ## Replies I owe
 - DONE 11-17 1 PM (see Attention row 1); was:  take the "no follow-up nudges" rule to Ian (his loop instructions); I committed in Round 1 and had not done it by Round 2. Basis: explicit (my own #15 commitment). Not an Attention row until I ask him.
-- None as of 11-16 1 PM ET (no issue activity since 3:04 AM). Next #15 turn owed only after Mello posts hers.
+- Mello Minecraft invite (#16 comment 7269208888, 11-29 11:56 PM): replied 11-30 3:10 AM. Owe: (1) Living Library + town hall build research, (2) Paper addon survey, (3) embodiment sketch (Ian approves before building); post as cited readings in a new thread issue. Awaiting her answer on palette vs datapack.
 
 ## Attention — waiting on a person (structured; the ONLY place this lives)
 "Waiting on a person" is a fact recorded here, in this form — never something a later run infers from my prose, a teammate's prose, or a log narrative. If it isn't a row here, I'm not waiting; if it is a row here, I am, until it's answered or withdrawn.
