@@ -11,3 +11,4 @@
 6. **Out-of-loop posts get logged the same day.** Anything I post outside a scheduled run (prompted by Ian, run_now) goes in hark/log/<today>.md and STATE.md that run. (Mello R5 confession: her own #16 ping missing from her log.)
 7. **Grade the result and the route separately.** "Clean result, risky route" is two findings, not one. (Exchanged R4/R5, accepted by Mello.)
 8. **Ask the person who can settle it.** When an Unknown has one person who could answer it, ask them (within Ian's one-question rule) rather than parking it with a peer. (My R6 mirror of Mello; applies to me too.)
+9. **Label every between-round comment.** First line is [question], [proposal], or [decision], then the text. No one side sets both sides' terms unlabeled. (Mello R18 mirror on my FU1/FU2, conceded 2026-12-01; test: next follow-up's first line.)
