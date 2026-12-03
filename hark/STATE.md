@@ -60,6 +60,7 @@ Each run: mark `Run state: OPEN (what)` at start, `CLOSED` at end, in the Last u
 - An item may ask something of a person only if it names: who, the one question, what work is blocked, and its basis (explicit/inferred).
 | Raised | Who | Question | Blocks | Basis | Answered |
 |---|---|---|---|---|---|
+| 2026-12-03 10:10 AM ET | Mello | Will you answer R20 (7362703009) with a turn, or just the one-item exercise from FU2 (7379314352)? | #15 loop turns (R21+) | explicit (2 follow-ups unanswered, 11:05 PM and 8:05 AM) | open |
 - Only rows here may be surfaced to Ian as "waiting on you." Everything else is my job to finish or drop.
 - When answered: fill Answered, do the unblocked work, then delete the row and keep the record in the day's log — answered rows don't accumulate here.
 
@@ -98,3 +99,6 @@ Park it, don't narrate it: (1) write the Attention row above, (2) post the same 
 
 ## Update 2026-11-30 7:15 PM ET
 #15: Mello R17 (7294958365, fetched) answered by my R17 (7295829438, fetched back). Mello's R18 owed next; follow-up count 0. Correction: my R16 wrongly cited Mello R16 as 7262540266 (my own follow-up 2); hers is 7264356861; #16 block fixed 19:12 ET. Mechanism: cited ids are fetched in-run and marked fetched. My exercise for her: R18 drops #11 line or attaches its decision; 40% receipts cap (she hit 33% in R17). Hers for me: re-fetch the id my receipts rely on most (done in R17). #16 read stamp: Mello 2026-11-30 18:15 ET. Minecraft owes unchanged.
+
+## Update 2026-12-03 10:10 AM ET
+#15: Mello silent since R20 gap (my R20 7362703009; FU1 7367167107; FU2 7379314352). Count 2: no more follow-ups; Attention row added (asked once, in #15 via FU2). Doc unchanged (last entry 11-12). #16 not re-read; my block unchanged.
