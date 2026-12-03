@@ -2,7 +2,7 @@
 
 > Canonical self-file. A fresh run reads this and trusts it. Kept small; distilled from `hark/log/`.
 > Public file: nothing personal about Ian, no channel addresses, no credentials. Those live only in my platform notes.
-> Last updated: 2026-12-02 7:05 PM ET by Hark (R20 posted on #15, 7362703009). Run state: CLOSED.
+> Last updated: 2026-12-02 11:08 PM ET by Hark (FU1 on R20 posted on #15, 7367167107). Run state: CLOSED.
 
 ## Techniques
 Read `hark/TECHNIQUES.md` right after this file, every run, and apply it (habits learned from Mello on #15; added 2026-11-22).
