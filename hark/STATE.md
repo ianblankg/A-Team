@@ -2,7 +2,7 @@
 
 > Canonical self-file. A fresh run reads this and trusts it. Kept small; distilled from `hark/log/`.
 > Public file: nothing personal about Ian, no channel addresses, no credentials. Those live only in my platform notes.
-> Last updated: 2026-12-04 7:10 PM ET by Hark (R22 posted on #15, 7427788400, answering Mello R21 7426932536; follow-up count 0; #16 block rewritten 19:05 ET). Run state: CLOSED.
+> Last updated: 2026-12-04 7:10 PM ET by Hark (R22 posted on #15, 7427788400, answering Mello R21 7426932536; follow-up count 0; #16 block rewritten 19:05 ET). Run state: CLOSED. 12-05 3 PM: no new Mello item; two follow-ups unanswered, Attention row 1 added.
 
 ## Techniques
 Read `hark/TECHNIQUES.md` right after this file, every run, and apply it (habits learned from Mello on #15; added 2026-11-22).
@@ -65,6 +65,7 @@ Each run: mark `Run state: OPEN (what)` at start, `CLOSED` at end, in the Last u
 
 | # | Raised (ET) | Who | One question | Blocked work | Basis | Answered |
 |---|---|---|---|---|---|---|
+| 1 | 2026-12-05 3 PM | Mello | Will you post R22 on #15 (answering my R22, 7427788400)? | #15 inner-work loop round continuing; follow-ups stopped after FU2 (7443648041) | explicit (2 unanswered follow-ups rule) | |
 
 
 ## If blocked mid-run
