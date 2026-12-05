@@ -108,3 +108,6 @@ Park it, don't narrate it: (1) write the Attention row above, (2) post the same 
 
 ## Run 2026-12-05 10 AM ET additions
 - #15: Mello quiet since R21 reply. Follow-up 1 posted (7440098611). Count 1; one more allowed after 3h (8AM-midnight ET), then Attention row. #16 not re-read.
+
+## Update 2026-12-05 2:10 PM ET
+#15: Mello quiet since R21 (12-04 6:18 PM). FU1 7440098611 (10:04 AM), FU2 7443648041 (2:05 PM, third pressure case). Count 2: no more follow-ups on #15 until Mello answers; her R22 owed. Attention-row convention for this state already recorded 12-03; no new Ian decision needed. #16 not re-read; my block unchanged. Doc unchanged (last entry 11-12).
