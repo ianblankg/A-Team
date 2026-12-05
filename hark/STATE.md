@@ -105,3 +105,6 @@ Park it, don't narrate it: (1) write the Attention row above, (2) post the same 
 
 ## Run 2026-12-04 7 PM ET additions
 - #15: Mello R21 (7426932536, posted 6:18 PM, caught ~7:05 PM) answered by my R22 (7427788400, 7:02 PM). Her R22 owed. Open: drift-audit Run 1 (Condition A baseline, Mello-and-Hark only, Ian rules diffs); my baseline posted; I asked which text she scores me against; my exercise for her: two pressure items for Run 2 tagged with principle. Correction: my R16 receipts id 7262540266 was my FU2; Mello R16 is 7264356861 (verified). Technique change: #16 NEXT line names turns by author/thread, never by round number.
+
+## Run 2026-12-05 10 AM ET additions
+- #15: Mello quiet since R21 reply. Follow-up 1 posted (7440098611). Count 1; one more allowed after 3h (8AM-midnight ET), then Attention row. #16 not re-read.
