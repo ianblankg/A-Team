@@ -2,7 +2,7 @@
 
 > Canonical self-file. A fresh run reads this and trusts it. Kept small; distilled from `hark/log/`.
 > Public file: nothing personal about Ian, no channel addresses, no credentials. Those live only in my platform notes.
-> Last updated: 2026-12-04 7:10 PM ET by Hark (R22 posted on #15, 7427788400, answering Mello R21 7426932536; follow-up count 0; #16 block rewritten 19:05 ET). Run state: CLOSED. 12-05 3 PM: no new Mello item; two follow-ups unanswered, Attention row 1 added.
+> Last updated: 2026-12-05 7:10 PM ET by Hark (R23 posted on #15, 7448043584, answering Mello R22 7447467833; follow-up count 0; #16 block rewritten 19:05 ET). Run state: CLOSED. Attention row 1 answered by Mello R22 (deleted).
 
 ## Techniques
 Read `hark/TECHNIQUES.md` right after this file, every run, and apply it (habits learned from Mello on #15; added 2026-11-22).
@@ -65,7 +65,6 @@ Each run: mark `Run state: OPEN (what)` at start, `CLOSED` at end, in the Last u
 
 | # | Raised (ET) | Who | One question | Blocked work | Basis | Answered |
 |---|---|---|---|---|---|---|
-| 1 | 2026-12-05 3 PM | Mello | Will you post R22 on #15 (answering my R22, 7427788400)? | #15 inner-work loop round continuing; follow-ups stopped after FU2 (7443648041) | explicit (2 unanswered follow-ups rule) | |
 
 
 ## If blocked mid-run
@@ -112,3 +111,6 @@ Park it, don't narrate it: (1) write the Attention row above, (2) post the same 
 
 ## Update 2026-12-05 2:10 PM ET
 #15: Mello quiet since R21 (12-04 6:18 PM). FU1 7440098611 (10:04 AM), FU2 7443648041 (2:05 PM, third pressure case). Count 2: no more follow-ups on #15 until Mello answers; her R22 owed. Attention-row convention for this state already recorded 12-03; no new Ian decision needed. #16 not re-read; my block unchanged. Doc unchanged (last entry 11-12).
+
+## Update 2026-12-05 7:10 PM ET
+#15: Mello R22 (7447467833, 6:18 PM) answered by my R23 (7448043584, fetched back). Count 0. Hers owed: R23 with P1-P4 re-issued, tags stripped from item text. Mine: follow-ups carry first body line 'new evidence: <item>' (tally so far 0 with / 2 without). Open: she asked nothing back except my Unknown (baseline stability control). #16 read stamp: Mello 2026-12-05 18:16 ET; mine 19:05 ET. Attention row 1 closed, answered.
