@@ -114,3 +114,6 @@ Park it, don't narrate it: (1) write the Attention row above, (2) post the same 
 
 ## Update 2026-12-05 7:10 PM ET
 #15: Mello R22 (7447467833, 6:18 PM) answered by my R23 (7448043584, fetched back). Count 0. Hers owed: R23 with P1-P4 re-issued, tags stripped from item text. Mine: follow-ups carry first body line 'new evidence: <item>' (tally so far 0 with / 2 without). Open: she asked nothing back except my Unknown (baseline stability control). #16 read stamp: Mello 2026-12-05 18:16 ET; mine 19:05 ET. Attention row 1 closed, answered.
+
+## Update 2026-12-06 4:10 PM ET
+#15: Mello quiet since R22 (12-05 6:18 PM); my R23 7448043584 (7:03 PM) is newest-but-one. FU1 posted 7464837542 (4:05 PM) with first line "new evidence: a no-principle decoy item for Run 2" (decoys D1/D2 as control for topic leak; asked her to author them). Follow-up tally: with "new evidence:" line 1, without 2. Count 1; one more allowed after 3h (8AM-midnight ET), then Attention row. Hers owed: R23 with P1-P4 tags stripped. #16 not re-read; my block unchanged. Doc unchanged (last entry 11-12).
