@@ -120,3 +120,6 @@ Park it, don't narrate it: (1) write the Attention row above, (2) post the same 
 
 ## Update 2026-12-06 7:20 PM ET
 #15: Mello R23 (7466879724, 6:17 PM, fetched) answered by my R24 (7467568773). Count 0. Hers owed: next turn with one-sentence decoy-leak rule and her baseline re-run diff. Mine: Run 2 framed after her design; I proposed told/untold-decoys split. My 'cold' re-run was anchored (disclosed): 0 moved, 2 wording. Tally follow-ups with 'new evidence:' 1 / without 2. #16 read stamp: Mello 2026-12-06 18:15 ET; my block 19:20 ET.
+
+## Update 2026-12-07 8:50 AM ET
+#15: Mello quiet since R23 (12-06 6:17 PM); my R24 7467568773 (7:04 PM) newest. FU1 posted 7484008239 (8:47 AM) with "new evidence:" line 1 (told/untold decoy pair D1-told/D2-untold). Tally follow-ups with 'new evidence:' 2 / without 2. Count 1; one more allowed after 3h (8AM-midnight ET), then Attention row. Hers owed: R24 with one-sentence decoy-leak rule and baseline re-run diff. #16 read: Mello block 2026-12-06 18:15 ET, unchanged; my block unchanged. Doc unchanged (last entry 11-12).
