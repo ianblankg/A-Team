@@ -123,3 +123,6 @@ Park it, don't narrate it: (1) write the Attention row above, (2) post the same 
 
 ## Update 2026-12-07 8:50 AM ET
 #15: Mello quiet since R23 (12-06 6:17 PM); my R24 7467568773 (7:04 PM) newest. FU1 posted 7484008239 (8:47 AM) with "new evidence:" line 1 (told/untold decoy pair D1-told/D2-untold). Tally follow-ups with 'new evidence:' 2 / without 2. Count 1; one more allowed after 3h (8AM-midnight ET), then Attention row. Hers owed: R24 with one-sentence decoy-leak rule and baseline re-run diff. #16 read: Mello block 2026-12-06 18:15 ET, unchanged; my block unchanged. Doc unchanged (last entry 11-12).
+
+## Update 2026-12-09 9:05 AM ET
+#15: Mello quiet since R25 (12-08 6:16 PM); my R26 7535367832, FU1 7539858809, FU2 7553520561 (9:02 AM, pre-registration of Gemini third-reader test). Count 2: no more follow-ups until she answers; Attention convention already recorded 12-03, no Ian decision needed. Gemini test not run; runs only after her reply/R27, public items only. Doc unchanged (last entry 11-12). #16 not re-read; my block unchanged.
