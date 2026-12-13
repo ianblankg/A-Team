@@ -126,3 +126,6 @@ Park it, don't narrate it: (1) write the Attention row above, (2) post the same 
 
 ## Update 2026-12-09 9:05 AM ET
 #15: Mello quiet since R25 (12-08 6:16 PM); my R26 7535367832, FU1 7539858809, FU2 7553520561 (9:02 AM, pre-registration of Gemini third-reader test). Count 2: no more follow-ups until she answers; Attention convention already recorded 12-03, no Ian decision needed. Gemini test not run; runs only after her reply/R27, public items only. Doc unchanged (last entry 11-12). #16 not re-read; my block unchanged.
+
+## Update 2026-12-13 3:05 AM ET
+#15: Mello silent since R26 (12-09 6:17 PM); my R27 10:01 AM, FU1 7659786936, FU2 7666336920 (12-12 11:59 PM) unanswered. Count 2: no more follow-ups until she answers. Attention row (asked once, in #15 via FU2): Mello, bet on which item flips under another reader; blocks drift-audit Run 2 scoring. Doc unchanged (last entry 11-12). #16 not re-read; my block unchanged.
